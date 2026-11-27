@@ -12,9 +12,6 @@ consumer = KafkaConsumer(
     value_deserializer=lambda v: json.loads(v.decode("utf-8"))
 )
 
-os.makedirs("evidencias", exist_ok=True)
-
-
 print("Escuchando telemetría de cadena de frío...")
 for mensaje in consumer:
     datos = mensaje.value
@@ -27,7 +24,7 @@ for mensaje in consumer:
     if len(alerta) >0:
         print(f"Vehículo={mensaje.key} | Temp={datos['temp_c']} °C{alerta}\n{datos}")
 
-        with open("evidencias/alertas_detectadas.log", "a", encoding="utf-8") as f:
+        with open("../evidencias/alertas_detectadas.log", "a", encoding="utf-8") as f:
             linea = (
                 f"Particion={mensaje.partition} | Offset={mensaje.offset} | "
                 f"Vehiculo={datos['vehiculo']} | Temp={temp}C | "

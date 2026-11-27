@@ -1,0 +1,8 @@
+Particion=1 | Offset=97 | Vehiculo=CAM-04 | Temp=-17.8C | Lat=37.398 | Lon=-5.975 | Timestamp=2026-11-23T19:30:05Z
+Particion=2 | Offset=52 | Vehiculo=CAM-01 | Temp=-17.5C | Lat=37.3891 | Lon=-5.9845 | Timestamp=2026-11-23T19:31:05Z
+Particion=1 | Offset=98 | Vehiculo=CAM-02 | Temp=-16.8C | Lat=37.4021 | Lon=-5.9712 | Timestamp=2026-11-23T19:31:05Z
+Particion=0 | Offset=52 | Vehiculo=CAM-03 | Temp=-15.9C | Lat=37.3952 | Lon=-5.9789 | Timestamp=2026-11-23T19:31:05Z
+Particion=1 | Offset=99 | Vehiculo=CAM-04 | Temp=-14.0C | Lat=37.398 | Lon=-5.975 | Timestamp=2026-11-23T19:31:05Z
+Particion=2 | Offset=53 | Vehiculo=CAM-01 | Temp=-16.2C | Lat=37.3891 | Lon=-5.9845 | Timestamp=2026-11-23T19:32:05Z
+Particion=1 | Offset=100 | Vehiculo=CAM-02 | Temp=-15.1C | Lat=37.4021 | Lon=-5.9712 | Timestamp=2026-11-23T19:32:05Z
+Particion=0 | Offset=53 | Vehiculo=CAM-03 | Temp=-14.7C | Lat=37.3952 | Lon=-5.9789 | Timestamp=2026-11-23T19:32:05Z
